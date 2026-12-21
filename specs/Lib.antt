@@ -1,0 +1,3 @@
+module Lib {
+    // Public API specification for rattle-aes256 (FIPS 197 AES-256, AES-256-CTR, SP 800-38D AES-256-GCM & RFC 3394 AES-256-KW).
+}
