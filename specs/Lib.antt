@@ -1,3 +1,7 @@
-module Lib {
-    // Public API specification for rattle-aes256 (FIPS 197 AES-256, AES-256-CTR, SP 800-38D AES-256-GCM & RFC 3394 AES-256-KW).
-}
+-- SPDX-License-Identifier: Apache-2.0
+
+from RattleGenerated.Prelude use Bool, leb, ℕ
+
+-- Contract specification predicate for `rattle-aes256`.
+abbrev pub valid_rattle_aes256_bound : ℕ → ℕ → Bool
+valid_rattle_aes256_bound used limit = leb used limit
